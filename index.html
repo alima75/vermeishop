@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VermeiShop – As Melhores Ofertas da Shopee!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: #f8f8f8;
+        }
+        /* CABEÇALHO */
+        header {
+            background-color: #ED2939;
+            padding: 20px;
+            text-align: center;
+        }
+        .logo {
+            color: white;
+            font-size: 36px;
+            font-weight: bold;
+        }
+        .sub-logo {
+            color: #fff3f3;
+            font-size: 16px;
+        }
+        /* BANNER PRINCIPAL */
+        .banner {
+            background-image: url("https://i.imgur.com/EXEMPLO.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .texto-banner {
+            background: rgba(0,0,0,0.6);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .texto-banner h1 {
+            font-size: 42px;
+        }
+        .botao {
+            background-color: #FF6600;
+            color: white;
+            padding: 14px 30px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        /* PRODUTOS */
+        .produtos {
+            padding: 40px;
+        }
+        .titulo-produtos {
+            text-align: center;
+            font-size: 32px;
+            color: #ED2939;
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .info {
+            padding: 15px;
+        }
+        .info h3 {
+            font-size: 18px;
+        }
+        .preco {
+            color: #ED2939;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .comprar {
+            width: 100%;
+            background-color: #ED2939;
+            color: white;
+            border: none;
+            padding: 12px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        /* AVISO DE AFILIADO */
+        .aviso {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">VermeiShop</div>
+    <div class="sub-logo">As melhores ofertas da Shopee, direto para você!</div>
+</header>
+
+<section class="banner">
+    <div class="texto-banner">
+        <h1>🔥 OFERTAS QUENTES!</h1>
+        <p>Os produtos mais vendidos da Shopee você encontra aqui!</p>
+        <a href="https://seu-link-afiliado" class="botao">VER OFERTAS</a>
+    </div>
+</section>
+
+<section class="produtos">
+    <h2 class="titulo-produtos">🔥 PRODUTOS EM ALTA</h2>
+    <div class="grid">
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <img src="https://i.imgur.com/EXEMPLO1.jpg" alt="Produto">
+            <div class="info">
+                <h3>Fone Bluetooth Sem Fio</h3>
+                <p class="preco">R$ 29,90</p>
+                <a href="https://link-afiliado-produto1">
+                    <button class="comprar">VER NA SHOPEE</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <img src="https://i.imgur.com/EXEMPLO2.jpg" alt="Produto">
+            <div class="info">
+                <h3>Capa para Celular</h3>
+                <p class="preco">R$ 15,90</p>
+                <a href="https://link-afiliado-produto2">
+                    <button class="comprar">VER NA SHOPEE</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+            <img src="https://i.imgur.com/EXEMPLO3.jpg" alt="Produto">
+            <div class="info">
+                <h3>Utensílio de Cozinha</h3>
+                <p class="preco">R$ 22,90</p>
+                <a href="https://link-afiliado-produto3">
+                    <button class="comprar">VER NA SHOPEE</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="aviso">
+    <p>⚠️ AVISO IMPORTANTE: Este site é um canal de afiliado independente. Todas as compras são realizadas diretamente na plataforma Shopee. Não vendemos produtos diretamente, apenas compartilhamos links de afiliado. Todos os direitos pertencem à Shopee.</p>
+</footer>
+
+</body>
+</html>
